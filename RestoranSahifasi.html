@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restoran sahifasi</title>
+<style/>
+  header {
+  background:#333;
+  color:white;
+  text-align: 20px;
+  }
+
+  nav {
+  background: #555;
+  text-align: center;
+  padding: #15px;
+  position: sticky;
+  top: 0;
+  }
+
+  nav a {
+  color: white;
+  text-decoration: none;   /* tagida chiziq bo‘lmaydi*/
+      margin: 0 15px;          /* chap va o‘ngdan bo‘sh joy */
+      font-weight: bold;       /* yozuvni qalin qiladi */
+    }
+
+  nav a:hover {
+      color: yellow; /* sichqoncha olib borganda sariq bo‘ladi */
+    }
+
+   .menyu {
+      padding: 20px; /* ichki bo‘sh joy */
+    }
+
+  .menyu h2 {
+      text-align: center; /* “Menyu” sarlavhasini o‘rtaga joylaydi */
+      margin-bottom: 20px;
+    }
+
+    .taom {
+      background: white;                     /* taom kartochkasi oq bo‘ladi */
+      margin: 10px;                          /* tashqi bo‘sh joy */
+      padding: 15px;                         /* ichki bo‘sh joy */
+      border-radius: 8px;                    /* burchaklarini yumaloqlaydi */
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* soyani qo‘shadi */
+    }
+
+    .taom h3 {
+      margin: 0 0 10px; /* tepada joy qoldirmaydi, pastdan 10px joy tashlaydi */
+    }
+
+    footer {
+      background: #333;   /* orqa fon qora */
+      color: white;       /* yozuv oq */
+      text-align: center; /* yozuvni o‘rtaga qo‘yadi */
+      padding: 15px;      /* ichki bo‘sh joy */
+      margin-top: 20px;   /* tepada bo‘sh joy */
+    }
+    </style>
+</head>
+<body>
+
+  <!-- Tepasi (header qismi) -->
+  <header>
+    <h1>🍴 Mening Restoran Sahifam</h1> <!-- asosiy sarlavha -->
+    <p>Halol va mazali taomlar</p>  <!-- kichik yozuv -->
+  </header>
+
+  <!-- Navigatsiya (yuqori menyu) -->
+  <nav>
+    <a href="#menyu">Menyu</a> <!-- bosganda menyu bo‘limiga olib boradi -->
+    <a href="#aloqa">Aloqa</a> <!-- bosganda aloqa bo‘limiga olib boradi -->
+  </nav>
+
+  <!-- MENYU BO'LIMI -->
+  <section id="menyu" class="menyu">
+    <h2>Menyu</h2>
+
+    <div class="taom">
+      <h3>Burger</h3>
+      <p>Narxi: 25 000 so'm</p>
+    </div>
+
+    <div class="taom">
+      <h3>🍕 Pitsa</h3>
+      <p>Narxi: 45 000 so'm</p>
+    </div>
+
+    <div class="taom">
+      <h3>🥗 Salat</h3>
+      <p>Narxi: 20 000 so'm</p>
+    </div>
+
+    <div class="taom">
+      <h3>🥙 Shawarma</h3>
+      <p>Narxi: 18 000 so'm</p>
+    </div>
+
+    <div class="taom">
+      <h3>🍰 Cheesecake</h3>
+      <p>Narxi: 22 000 so'm</p>
+    </div>
+
+    <div class="taom">
+      <h3>☕ Qahva</h3>
+      <p>Narxi: 12 000 so'm</p>
+    </div>
+  </section>
+
+  <!-- ALOQA BO'LIMI -->
+  <footer id="aloqa">
+    <h2>Biz bilan aloqa</h2>
+    <p>📞 Telefon: +998 90 123 45 67</p>
+    <p>📍 Manzil: Toshkent shahri</p>
+  </footer>
+
+</body>
+</html>
